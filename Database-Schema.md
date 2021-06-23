@@ -7,4 +7,12 @@
 | password |    | not null |
 | createdAt |  date  | not null |
 | updatedAt |  date  | not null |
+* unique index on username
+* unique index on email
 
+
+| title | value | whatever |
+| ---- | ------ | ------------ |
+| info1 | val1 | whatev1 |
+| info2 | val2 | whatev2 |
+| info3 | val3 | whatev3 |
