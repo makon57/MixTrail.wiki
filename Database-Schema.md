@@ -10,19 +10,22 @@
 * unique index on username
 * unique index on email
 
-# IDK YET
-| title | value | whatever |
+# States
+| column name | datatype | details |
 | ---- | ------ | ------------ |
-| info1 | val1 | whatev1 |
-| info2 | val2 | whatev2 |
-| info3 | val3 | whatev3 |
+| id | integer | not null, PK |
+| name | string(50) | null, unique|
+| createdAt | date | not null |
+| updatedAt | date | not null |
 
-# IDK YET
-| title | value | whatever |
+# Trails
+| column name | datatype | details |
 | ---- | ------ | ------------ |
-| info1 | val1 | whatev1 |
-| info2 | val2 | whatev2 |
-| info3 | val3 | whatev3 |
+| id | integer | not null, PK |
+| name | string(50) | null, unique|
+| description | text | not null |
+| createdAt | date | not null |
+| updatedAt | date | not null |
 
 # IDK YET
 | title | value | whatever |
