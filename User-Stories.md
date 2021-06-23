@@ -1,4 +1,4 @@
-User Story 1: Login
+# User Story 1: Login
 - As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
 
 **Questions for Developing Acceptance Criteria**
@@ -37,7 +37,7 @@ Then I will still be logged in
 When I try to navigate to the homepage at the / route
 Then I will be redirected to the /login route
 
-**User Story 2: Sign Up**
+# User Story 2: Sign Up
 As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access this awesome website.
 
 **Questions for Developing Acceptance Criteria**
@@ -64,4 +64,22 @@ Are we allowing sign up via OAuth?
 Maybe later
 
 # Demo login User:
+As a demo user, they are able to try out the site with a demo user login via a single button click on the login and signup form, so that they can browse listed trails on MixTrails without having to go through the trouble of creating a new account.
+
+# View Trails
+**Questions**
+
+Does the user need to login to see a list of all listed trails ?
+No, a list of all parks is available to all users
+How does each park represent?
+For each park there's a div with an image that represents the park
+What are actions available on parks images?
+On the click of the icon user would be redirected to /parks/:id(\d+)
+Is there other ways to see the whole list?
+On the navbar on every page, there's a link to / homepage
+Acceptance Criteria
+When going to / homepage
+Then show the grid of images representing each park
+When clicking on the image
+Then redirect to /parks/:id(\d+), with specific park details
 
