@@ -4,13 +4,13 @@
 - Users can use a demo log in to try the site.
 - Demo users can only use features for limited time/without storing data.
 
-## 2. Accounts
+## 2. Profiles 
 - Logged in users can view their points, name, and rewards
 
 ## 3. Animes
 - Image & info of anime 
 
-## 4. Watchlist Library
+## 4. Watchlist Library (Bookshelves) 
 - Logged in users can create/edit watchlist 
 - Can create watchlists: will watch, have watched, currently watching
 
