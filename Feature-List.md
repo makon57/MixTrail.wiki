@@ -20,4 +20,4 @@
 - All users can see the reviews and ratings
 
 ## 6. Bonus:
-- Tags to find trails
+- Tags to find trails by rating 
