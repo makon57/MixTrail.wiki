@@ -1,7 +1,7 @@
-Welcome to the our Animate wiki!
+Welcome to the our Mix-Trails wiki!
 
-# Site Name: AniMate
-Anime reviewing, rating, and streaming-link site.
+# Site Name: MixTrail
+
 
 # [Feature List](https://github.com/makon57/12week-group-project/wiki/Feature-List)
 
