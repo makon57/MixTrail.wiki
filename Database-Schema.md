@@ -7,10 +7,9 @@
 | password |    | not null |
 | createdAt |  date  | not null |
 | updatedAt |  date  | not null |
-* unique index on username
-* unique index on email
-* Sequelize hasMany TrailList association
-* Sequelize belongsToMany Trails through Visited association
+
+* hasMany TrailList association
+* belongsToMany Trails through Visited association
 
 
 # States
@@ -21,7 +20,7 @@
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
-*unique index on name
+* hasMany Trails
 
 
 # Trails
@@ -34,19 +33,24 @@
 | updatedAt | date | not null |
 
 * unique index on name
-* Sequelize belongsToMany Users through Visited association
-* Sequelize belongsToMany TrailLists through RoutesParks association
-* Sequelize belongsToMany States through Locations association
+* belongsToMany Users through Visited association
+* belongsToMany TrailLists 
+* belongsTo States 
 
 
-# TrailList
+# TrailLists 
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
 | name | string(255) | null, unique|
+| trailId | integer| null, FK(Trails|
 | userId | integer | not null,FK(Users) |
+| hasVisited | boolean | |
 | createdAt | date | not null |
 | updatedAt | date | not null |
+
+* belongsTo Users 
+* hasMany Trails 
 
 
 # Visited 
@@ -59,6 +63,9 @@
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
+* belongsTo Users
+* hasMany Reviews
+
 # Reviews
 | column name | datatype | details |
 | ---- | ------ | ------------ |
@@ -67,3 +74,5 @@
 | text | text | not null |
 | createdAt | date | not null |
 | updatedAt | date | not null |
+
+* belongsTo Visited 
