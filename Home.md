@@ -1,4 +1,4 @@
-Welcome to the 12week-group-project wiki!
+Welcome to the our Animate wiki!
 
 # Site Name: AniMate
 Anime reviewing, rating, and streaming-link site.
@@ -7,5 +7,5 @@ Anime reviewing, rating, and streaming-link site.
 
 # [User Stories](https://github.com/makon57/12week-group-project/wiki/User-Stories)
 
-
+[DataBase Schema](https://github.com/makon57/12week-group-project/wiki/Database-Schema)
 
