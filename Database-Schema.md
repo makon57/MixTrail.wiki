@@ -31,8 +31,8 @@
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| name | string(50) | null, unique|
-| description | text | not null |
+| name | string(255) | null, unique|
+| userId | integer | not null,FK(users) |
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
