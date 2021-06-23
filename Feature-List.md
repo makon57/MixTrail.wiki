@@ -19,6 +19,5 @@
 - Logged in users can post/edit/delete reviews/ratings of a trail
 - All users can see the reviews and ratings
 
-## 7. Bonus:
-- Search across multiple models
-- Tags
+## 6. Bonus:
+- Tags to find trails
