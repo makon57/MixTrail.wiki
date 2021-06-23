@@ -20,8 +20,9 @@
 | name | string(50) | null, unique|
 | createdAt | date | not null |
 | updatedAt | date | not null |
+
 *unique index on name
-*Stat Trails
+
 
 # Trails
 | column name | datatype | details |
