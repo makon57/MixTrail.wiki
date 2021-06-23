@@ -62,3 +62,6 @@ What routes should we use for sign up?
 /sign-up
 Are we allowing sign up via OAuth?
 Maybe later
+
+# Demo login User:
+
