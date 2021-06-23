@@ -43,7 +43,7 @@
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
 | name | string(255) | null, unique|
-| trailId | integer| null, FK(Trails|
+| trailId | integer| null, FK(Trails)|
 | userId | integer | not null,FK(Users) |
 | hasVisited | boolean | |
 | createdAt | date | not null |
