@@ -7,5 +7,5 @@ Anime reviewing, rating, and streaming-link site.
 
 # [User Stories](https://github.com/makon57/12week-group-project/wiki/User-Stories)
 
-[DataBase Schema](https://github.com/makon57/12week-group-project/wiki/Database-Schema)
+# [DataBase Schema](https://github.com/makon57/12week-group-project/wiki/Database-Schema)
 
