@@ -13,7 +13,7 @@
 
 ## 4. Trail Routes (Bookshelves) 
 - Logged in users can create/edit their trail list
--  Edit status of trails (will visit, have visited, currently visiting )
+-  Edit status of trails (have visited )
 
 ## 5. Reviews/Ratings
 - Logged in users can post/edit/delete reviews/ratings of a trail
