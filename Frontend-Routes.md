@@ -17,7 +17,7 @@ This page displays a signup form.
 # `/`
 This page displays some hiking trails, as well as a navigation bar with login/signup or logout buttons. Each hiking trail has an visited button if it belongs to the currently logged in user. 
 - GET /
-- POST /mixtrails/:id/visited
+- POST /trails/:id/visited
 
 # `/trails`
 This page displays a form with which a logged in user can craft search for new trails to add to their visited list.
