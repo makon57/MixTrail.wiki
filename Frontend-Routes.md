@@ -8,9 +8,9 @@ This page displays a log in form
 - POST /login
 
 # `/signup`
-- This page displays a signup form.
+This page displays a signup form.
 
-# `Sign up page`
+**Sign up page**
 - GET /signup
 - POST /signup
 
