@@ -145,7 +145,7 @@ For logged in users only
 * In the trailList there would be a list Visited and a button to add a new list
 * Visited list is empty
 What would users with many lists see?
-* In the trailList there would be a list Visited, followed by custom trailLists and a button to add a new list
+* In the trailLists there would be a list Visited, followed by custom trailLists and a button to add a new trailList
 * Visited list as selected.
 ### Acceptance Criteria
 As a logged-out user
@@ -168,3 +168,5 @@ When no trails marked as Visited
 * Then the main area has a link "Add trails" that redirects to / homepage
 When clicking on the trailList name
 * Then update the main area with trails assigned in the trail
+# Create trailList
+
