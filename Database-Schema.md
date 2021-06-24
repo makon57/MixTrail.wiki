@@ -1,5 +1,3 @@
-![Database](https://imgur.com/a/6h7bIHK)
-
 # Users
 | column name | data type | details|
 | ---- | ------ | ------------ |
@@ -70,3 +68,5 @@
 
 * belongsTo Users 
 * belongsTo Trails
+
+![Database Schema](https://i.imgur.com/jgte6vb.png)
