@@ -168,5 +168,24 @@ When no trails marked as Visited
 * Then the main area has a link "Add trails" that redirects to / homepage
 When clicking on the trailList name
 * Then update the main area with trails assigned in the trail
+
 # Create trailList
+For logged-in users only
+1. Questions
+* Where can the user access the form to add a new trailList?
+/trailList
+Is form visible?
+No, it's hidden until the Add trailList button is not clicked
+**Acceptance Criteria**
+When the Add trailList button clicked
+Then show hidden form with field "TrailList name" and "Add trailList button"
+And there should be hidden field _csrf on that field
+And form has method POST and action /routes
+When the form submitted with an empty field
+Then show error message "Invalid name :( Try again"
+When form submitted with route name longer than 150 characters
+Then show error message "Name is too long :( Try again"
+When route successfully created
+Then add park name to the list and select it
+And the main area has a link "Add parks" that redirects to / homepage
 
