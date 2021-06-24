@@ -14,8 +14,16 @@ This page displays a signup form.
 - GET /signup
 - POST /signup
 
+# `/profile`
+This page will display users personal created trailList's, name, email, published reviews.
+
+**Profile**
+
+- GET /profile
+- POST /profile
+
 # `/`
-This page displays some hiking trails, as well as a navigation bar with a logout button. There is also a button to create a trail list. Each hiking trail has a button that can be used to add to a new trail list. 
+This page displays hiking trails, as well as a navigation bar with a logout button. There is also a button to create a trail list. Each hiking trail has a button that can be used to add to a new trail list. 
 - GET /
 - POST /trails/:id/
 
