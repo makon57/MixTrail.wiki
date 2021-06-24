@@ -27,9 +27,11 @@ This page displays individual hiking trails with associated a review and visited
 - DELETE /trails/:id/review
 - POST /trails/:id/rate
 - DELETE /trails/:id/rate
+- PATCH /trails/:id/rate
+- PATCH /trails/:id/review 
 
 
 # `/trailList`
-this page display all the different trails that you have created in a list form. The user is able to click on the trailist they want to access and see their added trails for that trailist.
+this page display all the different trails that you have created in a list form. The user is able to click on the trailList they want to access and see their added trails for that trailList.
 
-- GET /trailist/:id
+- GET /trailList/:id
