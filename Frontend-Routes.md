@@ -33,10 +33,11 @@ This page displays individual hiking trails with associated a review and visited
 - GET /trails/:id
 - POST /trails/:id/review
 - DELETE /trails/:id/review
+- PATCH /trails/:id/review
 - POST /trails/:id/rate
 - DELETE /trails/:id/rate
 - PATCH /trails/:id/rate
-- PATCH /trails/:id/review 
+ 
 
 
 # `/trailList`
