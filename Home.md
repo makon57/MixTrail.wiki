@@ -1,7 +1,7 @@
-Welcome to the our Mix-Trails wiki!
 
 # Welcome to Mix-Trails
 
+MixTrails, a  clone,
 
 # [Feature List](https://github.com/makon57/12week-group-project/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP
