@@ -9,4 +9,4 @@ Welcome to the our Mix-Trails wiki!
 
 # [DataBase Schema](https://github.com/makon57/12week-group-project/wiki/Database-Schema)
 
-# [Frontend Routes] (https://github.com/makon57/MixTrail/wiki/Frontend-Routes)
+# [Frontend Routes](https://github.com/makon57/MixTrail/wiki/Frontend-Routes)
