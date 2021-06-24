@@ -2,7 +2,7 @@
 # `/login`
 **Log in page**
 
-This page displays a log in form
+This page displays a login form with a regular login option, a demo login option, and access to sign-up for an account.
 
 - GET /login
 - POST /login
@@ -15,27 +15,19 @@ This page displays a signup form.
 - POST /signup
 
 # `/`
-This page displays some hiking trails, as well as a navigation bar with login/signup or logout buttons. Each hiking trail has an visited button if it belongs to the currently logged in user. 
+This page displays some hiking trails, as well as a navigation bar with a logout button. There is also a button to create a trai list. Each hiking trail has a button that can be used to add to a new trail list. 
 - GET /
-- POST /trails/:id/visited
-
-# `/trails`
-This page displays a form with which a logged in user can craft search for new trails to add to their visited list.
-
-- POST /trails
+- POST /trails/:id/
 
 # `/trails/:id`
-This page displays individual hiking trails with associated a review and visited, as well as a navigation bar with login/signup or logout buttons. If the logged in user has visited the trail, it will display visited as well as an option to see reviews. Logged in users can update the review or delete it from their list
+This page displays individual hiking trails with associated a review and visited, as well as a navigation bar with login/signup or logout buttons. if the logged-in user has visited the trail, it will display visited as well as an option to see reviews. Logged in users can update the review or delete it from their list
 
 - GET /trails/:id
-- POST /fauxtweets/:id/review
-- DELETE /fauxtweets/:id/review
+- POST /trails/:id/review
+- DELETE /trails/:id/review
 
 
-# `/trailist`
+# `/traillist`
 this page display all the different trails that you have created in a list form. The user is able to click on the trailist they want to access and see their added trails for that trailist.
 
 - GET /trailist/:id
-
-
-- GET/trailist:id
