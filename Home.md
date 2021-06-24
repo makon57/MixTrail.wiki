@@ -1,6 +1,6 @@
 Welcome to the our Mix-Trails wiki!
 
-# Site Name: MixTrail
+# Welcome to Mix-Trails
 
 
 # [Feature List](https://github.com/makon57/12week-group-project/wiki/Feature-List)
