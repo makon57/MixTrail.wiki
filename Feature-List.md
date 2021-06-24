@@ -4,20 +4,17 @@
 - Users can use a demo log in to try the site.
 - Demo users can only use features for limited time/without storing data.
 
-## 2. Profiles 
-- Logged in users can view their created lists
-
-## 3. Trails
+## 2. Trails
 - All users can browse through listed trails
 - Pre-filled Trail information in the database
 
-## 4. Trail Routes (Bookshelves) 
+## 3. Trail Routes (Bookshelves) 
 - Logged in users can create/edit their trail list
 -  Edit status of trails (have visited )
 
-## 5. Reviews/Ratings
+## 4. Reviews/Ratings
 - Logged in users can post/edit/delete reviews/ratings of a trail
 - All users can see the reviews and ratings
 
-## 6. Bonus:
+## 5. Bonus:
 - Tags to find trails by rating 
