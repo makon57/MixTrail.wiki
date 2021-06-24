@@ -15,7 +15,7 @@ This page displays a signup form.
 - POST /signup
 
 # `/`
-This page displays some hiking trails, as well as a navigation bar with a logout button. There is also a button to create a trai list. Each hiking trail has a button that can be used to add to a new trail list. 
+This page displays some hiking trails, as well as a navigation bar with a logout button. There is also a button to create a trail list. Each hiking trail has a button that can be used to add to a new trail list. 
 - GET /
 - POST /trails/:id/
 
@@ -25,9 +25,11 @@ This page displays individual hiking trails with associated a review and visited
 - GET /trails/:id
 - POST /trails/:id/review
 - DELETE /trails/:id/review
+- POST /trails/:id/rate
+- DELETE /trails/:id/rate
 
 
-# `/traillist`
+# `/trailList`
 this page display all the different trails that you have created in a list form. The user is able to click on the trailist they want to access and see their added trails for that trailist.
 
 - GET /trailist/:id
