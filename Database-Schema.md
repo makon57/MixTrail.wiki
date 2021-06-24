@@ -8,7 +8,7 @@
 | createdAt |  date  | not null |
 | updatedAt |  date  | not null |
 
-* hasMany TrailList association
+* hasMany TrailLists association
 * belongsToMany Trails through Visited association
 
 
@@ -32,9 +32,8 @@
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
-* unique index on name
 * belongsToMany Users through Visited association
-* belongsToMany TrailLists 
+* belongsTo TrailLists 
 * belongsTo States 
 
 
@@ -64,7 +63,8 @@
 | updatedAt | date | not null |
 
 * belongsTo Users
-* hasMany Reviews
+* hasMany Reviews 
+* hasMany Trails
 
 # Reviews
 | column name | datatype | details |
