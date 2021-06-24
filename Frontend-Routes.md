@@ -30,3 +30,12 @@ This page displays individual hiking trails with associated a review and visited
 - GET /trails/:id
 - POST /fauxtweets/:id/review
 - DELETE /fauxtweets/:id/review
+
+
+# `/trailist`
+this page display all the different trails that you have created in a list form. The user is able to click on the trailist they want to access and see their added trails for that trailist.
+
+- GET /trailist/:id
+
+
+- GET/trailist:id
