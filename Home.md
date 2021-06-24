@@ -10,3 +10,4 @@ List of user stories for each feature
 Schema of the PostgresQL database
 # [Frontend Routes](https://github.com/makon57/MixTrail/wiki/Frontend-Routes)
 Routes that return an HTML page that the user can interact with
+[API Documentation](https://github.com/makon57/MixTrail/wiki/API-Documentation)
