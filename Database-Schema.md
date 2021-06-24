@@ -1,4 +1,4 @@
-![Database Schema](https://imgur.com/a/6h7bIHK)
+![Database](https://imgur.com/a/6h7bIHK)
 
 # Users
 | column name | data type | details|
@@ -10,19 +10,9 @@
 | createdAt |  date  | not null |
 | updatedAt |  date  | not null |
 
-* hasMany TrailLists association
-* belongsToMany Trails through Visited association
-
-
-# States
-| column name | datatype | details |
-| ---- | ------ | ------------ |
-| id | integer | not null, PK |
-| name | string(50) | null, unique|
-| createdAt | date | not null |
-| updatedAt | date | not null |
-
-* hasMany Trails
+* hasMany Reviews 
+* hasMany TrailLists 
+* hasMany Trails through Visited association
 
 
 # Trails
@@ -31,12 +21,13 @@
 | id | integer | not null, PK |
 | name | string(50) | null, unique|
 | description | text | not null |
+| state | string(50) | not null |
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
 * belongsToMany Users through Visited association
 * belongsTo TrailLists 
-* belongsTo States 
+* hasMany Reviews
 
 
 # TrailLists 
@@ -64,17 +55,18 @@
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
-* belongsTo Users
-* hasMany Reviews 
+* belongsTo Users 
 * hasMany Trails
 
 # Reviews
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| visitedId | integer| null, FK(Visited|
+| trailId | integer| null, FK(Trails|
+| userId | integer | not null,FK(Users)|
 | text | text | not null |
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
-* belongsTo Visited 
+* belongsTo Users 
+* belongsTo Trails
