@@ -1,4 +1,6 @@
- ![](https://files.slack.com/files-pri/T03GU501J-F0265GLL8QK/screen_shot_2021-06-24_at_6.14.42_pm.png)# Users
+![Database Schema](https://imgur.com/a/6h7bIHK)
+
+# Users
 | column name | data type | details|
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
