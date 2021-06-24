@@ -86,12 +86,12 @@ Custom route, some trails saved into trailList, and some reviews.
 **Questions**
 
 1. Does the user need to login to see a list of all listed trails ?
-* No, a list of all parks is available to all users
-2. How does each park represent?
+* No, a list of all trails is available to all users
+2. How does each trail represent?
 * For each trail there's a div with an image that represents the trails
 3. What are actions available on trails images?
 * On the click of the icon user would be redirected to /trails/:id(\d+)
-4. Is there other ways to see the whole list?
+4. Is there another way to see the whole list?
 * On the navbar on every page, there's a link to / homepage
 
 ### Acceptance Criteria
@@ -101,7 +101,7 @@ When clicking on the image
 Then redirect to /trails/:id(\d+), with specific trail details
 
 # View details of each trail 
-As a user authorized or not I want to see each park's details.
+As a user authorized or not I want to see each trail's details.
 
 ### Questions
 1. Are trail details available to unauthorized users?
@@ -115,7 +115,7 @@ Clicking on the trail image on the homepage or going to /trails/:id(\d+) page
 1. When provided id in /trails/:id(\d+) is invalid
 * Then show 404 error
 **For logged-out user**
-2. When logged-out user visit's park's page
+2. When logged-out user visit's trail's page
 * Then show trail name, state, description, average rating, reviews list
 * And show the rate panel
 * And show the Leave Review button
@@ -124,7 +124,7 @@ Clicking on the trail image on the homepage or going to /trails/:id(\d+) page
 * When the Leave Review button activated
 * Then redirect to /sign-in page
 **For logged-in users**
-4.When logged-in user visit's park's page
+4.When logged-in user visit's trails page
 * Then show trail name, state, description, the average rating
 * And show reviews list with user's reviews first and the rest of reviews ordered by date
 * And show rate panel
@@ -132,7 +132,7 @@ Clicking on the trail image on the homepage or going to /trails/:id(\d+) page
 * And show the Leave Review form with textarea and submit button
 5. When the trail was already visited
 * Then show the Rate panel with proper class setting
-6. When the park wasn't yet visited
+6. When the trail wasn't yet visited
 * Then to mark trail as visited rate the trail
 * And the Review form has mandatory rate field
 
