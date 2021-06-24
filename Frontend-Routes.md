@@ -43,3 +43,5 @@ This page displays individual hiking trails with associated a review and visited
 this page display all the different trails that you have created in a list form. The user is able to click on the trailList they want to access and see their added trails for that trailList.
 
 - GET /trailList/:id
+- POST /trailList/:id
+- DELETE /trailList/:id
