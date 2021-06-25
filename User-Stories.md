@@ -51,7 +51,7 @@
 # Sign Up
 As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access this awesome website.
 
-### Questions 
+** Questions **
 1. Will the user enter a username and an email address to signup?
     * Yes
 2. Will we confirm their password during signup?
@@ -112,7 +112,7 @@ As a demo user, they are able to try out the site with a demo user login via a s
 4. Is there another way to see the whole list?
    * On the navbar on every page, there's a link to / homepage
 
-### Acceptance Criteria
+** Acceptance Criteria**
 
 1. When going to / homepage
   * Then show the grid of images representing each trail
