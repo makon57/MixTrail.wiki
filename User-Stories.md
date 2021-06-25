@@ -364,7 +364,8 @@ On the /trails/:id(\d+) page through drop-down menu deselect trailList
 * Then deselect trailList from the drop-down list
 * And do not redirect.
 
-# Rate trail/Add trail to visited
+#  Rate trail/ Add trail to visited
+
 As a logged in user, I want to be able to rate a trail and add it to my visited list, so that I can record where I have been and my experience at the trails out of 5 stars.
 
 **Questions**
@@ -392,5 +393,57 @@ Given that I'm a logged in user
 * Then the trails's page will show in bold that the trail has been visited
 * Then the trail will display on the "Visited" list in /trailLists page
 
+# Remove trail from visited
 
+As a logged in user, I want to be able to remove a trail from my visited list so I can make my visited list accurate.
 
+**Questions**
+1. Will the user need to login before they can remove a trail from their "Visited" list?
+* Yes, user will need to login.
+
+2. Where can the user remove the trail from being visited?
+* User can access the /trails/:id page and click the visited button to unselect it.
+* Or they can access their "Visited" list and click the remove button.
+
+**Acceptance Criteria**
+Given that I'm a logged-out user
+
+1. When I try to remove a trail from my visited list
+* Then I will be prompted to login.
+
+Given that I'm a logged in user
+
+1. When I want to click on the "Visited" button on a trail's page
+* Then the button will unselect/unbold.
+
+1. When I click "Remove/Delete" the trail from my "Visited" list
+* Then the "Visited" list will re-render to have the trail removed.
+
+# Add a review on visited trails
+As a logged in user, I want to be able to write a review on a trail I visited so that visitors to the site can see my experience at the location.
+
+**Questions**
+1. Will the user need to login before they can remove a park from their "Visited" list?
+* Yes, user will need to login.
+Will the user need to visit the park before writing a review?
+Yes, the user needs to mark the park as visited before they can write a review.
+Where can the user write a review?
+User can access the /parks/:id page and select the "Write a Review" button.
+Will the user be able to save their draft?
+Not yet
+What happens if the user changes their mind about writing a review?
+They can select the cancel button and be re-directed back to the parks page.
+Will the user be able to add more than one review?
+Yes.
+Acceptance Criteria
+Given that I'm a logged-out user
+When I try to write a review for a park
+Then I will need to login since the button won't be available for logged out users.
+Given that I'm a logged in user
+When I want to click on the "Write A Review" button on a park's page
+Then the user will be redirected to a new page to write a review
+There will be a text box for the user to write the review.
+When I want to submit the review
+Then I can click the "Submit" button
+When I want to cancel the review
+Then I can click the cancel button and be redirected to park page
