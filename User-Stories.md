@@ -5,18 +5,25 @@
 
 1. Will he user enter a username or an email address to login?
     *  User will login via email and password
+
 2. What routes should we use for login?
     *  User will login via /login route
+
 3. Where should the user be redirected after login?
      * User will be redirected to the / homepage
+
 4. Will we allow OAuth authentication via a third party?
      * Not yet -- maybe in a future story
+
 5. What happens if the user doesn't exist yet?
      * Display the message Invalid Login :( please try again.
+
 6. What happens if the user enters the wrong password?
      * Display the message Invalid Login :( please try again.
+
 7. Should this story include allowing a user to reset their password?
     * Not yet -- maybe in a future story
+
 8. Should logging in use session-based or use token-based authentication?
    * We will use session-based auth for now
 
@@ -24,10 +31,13 @@
 1. Given that I'm a logged-out user and
    *Then there will be a login form with an email and password field and a "Login" 
   button to submit the form.
+
 2. When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
    * Then at the top of the form, I will see a red message Invalid Login :( please try again.
+
 3. When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
    * Then at the top of the form, I will see a red message Invalid Login :( please try again.
+
 4. When I try to fill out the form with a valid email and password and press press Enter or press the "Login" button
       *   Then I will be redirected to the homepage at the /route.
 
@@ -87,6 +97,7 @@ As a demo user, they are able to try out the site with a demo user login via a s
 * Trails/descriptions to view, some trails saved into trailList, and some reviews.
 
 # View Trails
+
 **Questions**
 
 1. Does the user need to login to see a list of all listed trails ?
@@ -102,6 +113,7 @@ As a demo user, they are able to try out the site with a demo user login via a s
    * On the navbar on every page, there's a link to / homepage
 
 ### Acceptance Criteria
+
 1. When going to / homepage
   * Then show the grid of images representing each trail
 
@@ -149,11 +161,13 @@ As a user authorized or not I want to see each trail's details.
 * Then to mark trail as visited rate the trail
 * And the Review form has mandatory rate field
 
-#View all TrailLists for the user 
+# View all TrailLists of a user
 For logged in users only
+
 ### Questions
 1. What route is used?
 /trailLists
+
 2. What would a new user see?
 * In the trailList there would be a list Visited and a button to add a new list
 * Visited list is empty
@@ -162,15 +176,17 @@ What would users with many lists see?
 * Visited list as selected.
 ### Acceptance Criteria
 As a logged-out user
-When navigating to "/trailLists"
+1. When navigating to "/trailLists"
 * Then shows 404 page
 As logged-in user
- When a new user's created
+
+2.  When a new user's created
 * Then trailLists are listed in the sidebar
 * And only one trailList listed - Visited
 * And no trailList added
 * And the main area has a link "Add Trails" that redirects to / homepage
-When the user has many trailLists
+
+3. When the user has many trailLists
 * Then trailLists are listed in the sidebar
 * And Visited trailList is listed on top and is selected
 * And custom lists are following in alphabetical order
@@ -349,4 +365,32 @@ On the /trails/:id(\d+) page through drop-down menu deselect trailList
 * And do not redirect.
 
 # Rate trail/Add trail to visited
+As a logged in user, I want to be able to rate a trail and add it to my visited list, so that I can record where I have been and my experience at the trails out of 5 stars.
+
+**Questions**
+1. Will the user need to login before they can rate and add a trail to their visited list?
+* Yes, user will need to login.
+
+2. Where can the user rate the trail?
+* User will be redirected to the rating/review form when they have added a trail to "visited"
+
+3. Where can the user add the trail to their visited list?
+* User can add the trail they have visited by visiting trail page and clicking "Visited" button on the trail drop down.
+
+**Acceptance Criteria**
+Given that I'm a logged-out user
+
+1.  When I try to rate trail or add trail to my visited list
+* Then I will be prompted to login.
+
+Given that I'm a logged in user
+
+2. When I rate a trail on the trail's page
+* Then the trail will display the stars you rate it
+
+3. When I mark the trail as visited
+* Then the trails's page will show in bold that the trail has been visited
+* Then the trail will display on the "Visited" list in /trailLists page
+
+
 
