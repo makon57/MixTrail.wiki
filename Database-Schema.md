@@ -31,7 +31,6 @@
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| name | string(255) | null, unique|
 | trailId | integer| null, FK(Trails)|
 | trailShelvesId | integer | not null,FK(TrailShelves) |
 | hasVisited | boolean | |
