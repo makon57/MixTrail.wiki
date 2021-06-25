@@ -3,7 +3,7 @@
 
 **Questions**
 
-1. Will he user enter a username or an email address to login?
+1. Will the user enter a username or an email address to login?
     *  User will login via email and password
 
 2. What routes should we use for login?
@@ -21,15 +21,15 @@
 6. What happens if the user enters the wrong password?
      * Display the message Invalid Login :( please try again.
 
-7. Should this story include allowing a user to reset their password?
-    * Not yet -- maybe in a future story
+7. Should this site allow a user to reset their password?
+    * Not yet -- maybe in the future 
 
 8. Should logging in use session-based or use token-based authentication?
    * We will use session-based auth for now
 
 **Acceptance criteria**
-1. Given that I'm a logged-out user and
-   *Then there will be a login form with an email and password field and a "Login" 
+1. Given that I'm a logged-out user
+   * There will be a login form with an email and password field and a "Login" 
   button to submit the form.
 
 2. When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
@@ -127,15 +127,16 @@ As a user authorized or not I want to see each trail's details.
 1. Are trail details available to unauthorized users?
   * Yes
 2. How can I access trail information?
-   * Clicking on the trail image on the homepage or going to /trails/:id(\d+) page
+  * Clicking on the trail image on the homepage or going to /trails/:id(\d+) page
 3. What information is available
   * Trail name, state location, description, average rating, reviews
 
 ### Acceptance Criteria
-1. When provided id in /trails/:id(\d+) is invalid
+1. When provided id in /trails/:id(\\d+) is invalid
 * Then show 404 error
 
 **For logged-out user**
+
 2. When logged-out user visit's trail's page
 * Then show trail name, state, description, average rating, reviews list
 * And show the rate panel
@@ -147,6 +148,7 @@ As a user authorized or not I want to see each trail's details.
 * Then redirect to /sign-in page
 
 **For logged-in users**
+
 4.When logged-in user visit's trails page
 * Then show trail name, state, description, the average rating
 * And show reviews list with user's reviews first and the rest of reviews ordered by date
@@ -166,36 +168,39 @@ For logged in users only
 
 ### Questions
 1. What route is used?
-/trailShelf
+* /trailShelf
 
 2. What would a new user see?
 * In the trailShelves there would be a list of the trailShelves and a button to add a new list
 * Visited list is empty
 What would users with many lists see?
-* In the trailShelf there would be a list Visited, followed by custom trailShelf and a button to add a new trailShelf
+* In the trailShelf there would be a default list "Visited", followed by custom trailShelf and a button to add a new trailShelf
 * Visited list as selected.
 ### Acceptance Criteria
 As a logged-out user
 1. When navigating to "/trailShelves"
 * Then shows 404 page
+
 As logged-in user
 
 2.  When a new user's created
 * Then trailShelf are listed in the sidebar
 * And only two default trailShelf is listed - Visited, Want to visit. 
-
 * And the main area has a link "Add Trails" that redirects to / homepage
 
 3. When the user has many trailShelfs
 * Then trailShelfs are listed in the sidebar
 * And Visited trailShelf is listed on top and is selected
 * And custom lists are following in alphabetical order
-* And each custom list would have a form with method DELETE and trailShelves "/trailShelves/:id(\d+)"
-When trails marked as visited
+* And each custom list would have a form with method DELETE and trailShelves "/trailShelves/:id(\\d+)"
+
+4. When trails marked as visited
 * Then trails are listed in the main area
-When no trails marked as Visited
+
+5. When no trails marked as Visited
 * Then the main area has a link "Add trails" that redirects to / homepage
-When clicking on the trailShelves name
+
+6. When clicking on the trailShelves name
 * Then update the main area with trails assigned in the trail
 
 # Create trailShelf
@@ -247,12 +252,14 @@ As a user authorized or not I want to see each park's details.
 * Then show trail name, location, description, average rating, reviews list
 * And show the rate panel
 * And show the Leave Review button
+
 2. When rate panel activated (one of the stars clicked)
 * Then redirect to /sign-in page
 * When the Leave Review button activated
 * Then redirect to /sign-in page
 
 **For logged-in users**
+
 3. When logged-in user visit's trail's page
 * Then show trail name, location, description, the average rating
 * And show reviews list with user's reviews first and the rest of reviews ordered by date
@@ -268,15 +275,16 @@ When the trail wasn't yet visited
 
 # See all the trailShelves for the user
 For logged in users only
-**Questions**
-What route is used?
-/trailShelves
 
-What would a new user see?
+**Questions**
+1. What route is used?
+* /trailShelves
+
+2. What would a new user see?
 * In trailShelves there would be a list Visited and a button to add a new personalized trailShelves
 * Visited list a default trailShelves and comes empty
 
-What would users with many trailShelves see?
+3. What would users with many trailShelves see?
 * List of all existing trailShelves
 
 **Acceptance Criteria**
@@ -286,6 +294,7 @@ As a logged-out user
 Then shows 404 page
 
 As logged-in user
+
 2. When a new user's created
 * Then trailShelves are listed in the sidebar
 * And only  trailShelves listed - Visited , has vistied (default)
@@ -300,15 +309,17 @@ As logged-in user
 
 4. When trails marked as visited
 * Then trails are listed in the main area
-* When no trails marked as Visited
+
+5.  When no trails marked as Visited
 * Then the main area has a link "Add Trails" that redirects to / homepage
 
 # Create a trailShelves
 For logged-in users only
+
 **Questions**
 
 1. Where can the user access the form to add a new shelf?
-/trailShelves
+* /trailShelves
 
 2. Is form visible?
 * No, it's hidden until the Add trailShelves button is not clicked
@@ -345,13 +356,14 @@ For logged in users only
 * And allow multiple choice for the form
 * And do not redirect
 
-#Remove trail from the trailList
+# Remove trail from the trailList
 For logged-in users only
+
 **Questions**
 
 1. How can the user remove the trail from the trailList?
-On the /trailList page select the list and press the remove button next to the trail
-On the /trails/:id(\d+) page through drop-down menu deselect trailList
+* On the /trailList page select the list and press the remove button next to the trail
+* On the /trails/:id(\d+) page through drop-down menu deselect trailList
 
 **Acceptance Criteria**
 1. When on /trailList page delete the only trail in the trailList
@@ -364,7 +376,7 @@ On the /trails/:id(\d+) page through drop-down menu deselect trailList
 * Then deselect trailList from the drop-down list
 * And do not redirect.
 
-#  Rate trail/ Add trail to visited
+# Rate trail/ Add trail to visited
 
 As a logged in user, I want to be able to rate a trail and add it to my visited list, so that I can record where I have been and my experience at the trails out of 5 stars.
 
@@ -379,6 +391,7 @@ As a logged in user, I want to be able to rate a trail and add it to my visited 
 * User can add the trail they have visited by visiting trail page and clicking "Visited" button on the trail drop down.
 
 **Acceptance Criteria**
+
 Given that I'm a logged-out user
 
 1.  When I try to rate trail or add trail to my visited list
@@ -461,26 +474,28 @@ Given that I'm a logged in user
 3. When I want to cancel the review
 * Then I can click the cancel button and be redirected to trail page
 
+# Remove review
 As a logged in user, I want to be able to remove my review from a park so other viewers can't see my review because I changed my mind about my opinion.
 
-# Remove review
 **Questions**
 
 1. Will the user need to login before they can remove a a review?
 * Yes, user will need to login.
-1. Where can the user remove the review?
-User can access the /trails/:id page and click the remove button next to their review.
-1. What happens if the user didn't mean to delete their review?
+2. Where can the user remove the review?
+* User can access the /trails/:id page and click the remove button next to their review.
+3. What happens if the user didn't mean to delete their review?
 * User will need to re-write their review
 
 **Acceptance Criteria**
+
 Given that I'm a logged-out user
 
 1. When I try to remove a review
 * Then I will need to login since the button won't be available to logged out users.
+
 Given that I'm a logged in user
 
 1. When I want to to remove a review
 * Then the remove/delete button will be available next at the review I wrote only.
-* When I click "Remove/Delete" on my review
+2. When I click "Remove/Delete" on my review
 * Then the trails page will re-render to have the review removed.
