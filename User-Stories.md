@@ -425,16 +425,17 @@ As a logged in user, I want to be able to write a review on a trail I visited so
 **Questions**
 1. Will the user need to login before they can remove a park from their "Visited" list?
 * Yes, user will need to login.
-Will the user need to visit the park before writing a review?
-Yes, the user needs to mark the park as visited before they can write a review.
-Where can the user write a review?
-User can access the /parks/:id page and select the "Write a Review" button.
-Will the user be able to save their draft?
-Not yet
-What happens if the user changes their mind about writing a review?
-They can select the cancel button and be re-directed back to the parks page.
-Will the user be able to add more than one review?
-Yes.
+2. Will the user need to visit the park before writing a review?
+* Yes, the user needs to mark the park as visited before they can write a review.
+3. Where can the user write a review?
+* User can access the /trails/:id page and select the "Write a Review" button.
+4. Will the user be able to save their draft?
+* Not yet
+5. What happens if the user changes their mind about writing a review?
+* They can select the cancel button and be re-directed back to the parks page.
+6. Will the user be able to add more than one review?
+* Yes.
+
 Acceptance Criteria
 Given that I'm a logged-out user
 When I try to write a review for a park
