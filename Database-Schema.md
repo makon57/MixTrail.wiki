@@ -69,4 +69,4 @@
 * belongsTo Users 
 * belongsTo Trails
 
-![MixTrail Database Schema](https://imgur.com/gallery/XsBMH2L)
+![MixTrail Database Schema](https://i.imgur.com/smg0uCW.png)
