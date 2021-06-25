@@ -8,7 +8,7 @@
 - All users can browse through listed trails
 - Pre-filled Trail information in the database
 
-## 3. Trail Routes (Bookshelves) 
+## 3. Trail Lists (Bookshelves) 
 - Logged in users can create/edit their trail list
 -  Edit status of trails (have visited )
 
