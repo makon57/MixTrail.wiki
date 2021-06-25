@@ -12,5 +12,5 @@ A logged-in user can add or remove from their list of trails with visible confir
 - DELETE /api/visited/:id/remove
 ## Trail List
 A logged-in user can add or remove from their list of Trail Lists.
-- POST /api/trailShelf/:id/add
-- DELETE /api/trailShelf/:id/remove
+- POST /api/trailShelves/:id/add
+- DELETE /api/trailShelves/:id/remove
