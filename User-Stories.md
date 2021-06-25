@@ -442,11 +442,14 @@ As a logged in user, I want to be able to write a review on a trail I visited so
 * No 
 
 **Acceptance Criteria**
+
  Given that I'm a logged-out user
-When I try to write a review for a trail
-Then I will need to login since the button won't be available for logged out users.
+
+1. When I try to write a review for a trail
+* Then I will need to login since the button won't be available for logged out users.
+
 Given that I'm a logged in user
-When I want to click on the "Write A Review" button on a park's page
+1. When I want to click on the "Write A Review" button on a trails's page
 Then the user will be redirected to a new page to write a review
 There will be a text box for the user to write the review.
 When I want to submit the review
