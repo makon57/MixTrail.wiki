@@ -94,7 +94,7 @@ As a demo user, they are able to try out the site with a demo user login via a s
 
 **Questions**
 1. What pre-existing data would be available for the demo user?
-* Trails/descriptions to view, some trails saved into trailList, and some reviews.
+* Trails/descriptions to view, some trails saved into trailShelfs, and some reviews.
 
 # View Trails
 
@@ -151,7 +151,7 @@ As a user authorized or not I want to see each trail's details.
 * Then show trail name, state, description, the average rating
 * And show reviews list with user's reviews first and the rest of reviews ordered by date
 * And show rate panel
-* And show drop-down menu with TrailLists to add this trail to
+* And show drop-down menu with TrailShelfs to add this trail to
 * And show the Leave Review form with textarea and submit button
 
 5. When the trail was already visited
@@ -161,34 +161,34 @@ As a user authorized or not I want to see each trail's details.
 * Then to mark trail as visited rate the trail
 * And the Review form has mandatory rate field
 
-# View all TrailLists of a user
+# View all TrailShelfs of a user
 For logged in users only
 
 ### Questions
 1. What route is used?
-/trailLists
+/trailShelf
 
 2. What would a new user see?
-* In the trailList there would be a list Visited and a button to add a new list
+* In the trailShelfs there would be a list of the trailLists and a button to add a new list
 * Visited list is empty
 What would users with many lists see?
-* In the trailLists there would be a list Visited, followed by custom trailLists and a button to add a new trailList
+* In the trailShelf there would be a list Visited, followed by custom trailShelf and a button to add a new trailShelf
 * Visited list as selected.
 ### Acceptance Criteria
 As a logged-out user
-1. When navigating to "/trailLists"
+1. When navigating to "/trailShelves"
 * Then shows 404 page
 As logged-in user
 
 2.  When a new user's created
-* Then trailLists are listed in the sidebar
-* And only one trailList listed - Visited
-* And no trailList added
+* Then trailShelf are listed in the sidebar
+* And only two default trailShelf is listed - Visited, Want to visit. 
+
 * And the main area has a link "Add Trails" that redirects to / homepage
 
-3. When the user has many trailLists
-* Then trailLists are listed in the sidebar
-* And Visited trailList is listed on top and is selected
+3. When the user has many trailShelfs
+* Then trailShelfs are listed in the sidebar
+* And Visited trailShelf is listed on top and is selected
 * And custom lists are following in alphabetical order
 * And each custom list would have a form with method DELETE and trailList "/trailList/:id(\d+)"
 When trails marked as visited
@@ -198,7 +198,7 @@ When no trails marked as Visited
 When clicking on the trailList name
 * Then update the main area with trails assigned in the trail
 
-# Create trailList
+# Create trailShelf
 For logged-in users only
 ** Questions**
 
