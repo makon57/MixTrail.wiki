@@ -357,7 +357,7 @@ On the /trails/:id(\d+) page through drop-down menu deselect trailList
 1. When on /trailList page delete the only trail in the trailList
 * Then remove trail from the list and show link "Add trails" that redirects to / homepage in the Main area
 
-2. When on /routes page delete one of many parks in the route list
+2. When on /routes page delete one of many trails in the trailList
 * Then update the Main area without removed trail
 
 3. When on /trails/:id(\d+) page
@@ -413,32 +413,37 @@ Given that I'm a logged-out user
 
 Given that I'm a logged in user
 
-1. When I want to click on the "Visited" button on a trail's page
+2. When I want to click on the "Visited" button on a trail's page
 * Then the button will unselect/unbold.
 
-1. When I click "Remove/Delete" the trail from my "Visited" list
+3. When I click "Remove/Delete" the trail from my "Visited" list
 * Then the "Visited" list will re-render to have the trail removed.
 
 # Add a review on visited trails
 As a logged in user, I want to be able to write a review on a trail I visited so that visitors to the site can see my experience at the location.
 
 **Questions**
-1. Will the user need to login before they can remove a park from their "Visited" list?
+1. Will the user need to login before they can remove a trail from their "Visited" list?
 * Yes, user will need to login.
-2. Will the user need to visit the park before writing a review?
-* Yes, the user needs to mark the park as visited before they can write a review.
+
+2. Will the user need to visit the trail before writing a review?
+* Yes, the user needs to mark the trail as visited before they can write a review.
+
 3. Where can the user write a review?
 * User can access the /trails/:id page and select the "Write a Review" button.
+
 4. Will the user be able to save their draft?
 * Not yet
-5. What happens if the user changes their mind about writing a review?
-* They can select the cancel button and be re-directed back to the parks page.
-6. Will the user be able to add more than one review?
-* Yes.
 
-Acceptance Criteria
-Given that I'm a logged-out user
-When I try to write a review for a park
+5. What happens if the user changes their mind about writing a review?
+* They can select the cancel button and be re-directed back to the  page.
+
+6. Will the user be able to add more than one review?
+* No 
+
+**Acceptance Criteria**
+ Given that I'm a logged-out user
+When I try to write a review for a trail
 Then I will need to login since the button won't be available for logged out users.
 Given that I'm a logged in user
 When I want to click on the "Write A Review" button on a park's page
@@ -447,4 +452,4 @@ There will be a text box for the user to write the review.
 When I want to submit the review
 Then I can click the "Submit" button
 When I want to cancel the review
-Then I can click the cancel button and be redirected to park page
+Then I can click the cancel button and be redirected to trail page
