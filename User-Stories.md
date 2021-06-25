@@ -1,7 +1,7 @@
 #  Login
 - As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
 
-### Questions
+**Questions**
 
 1. Will he user enter a username or an email address to login?
     *  User will login via email and password
@@ -27,7 +27,7 @@
 8. Should logging in use session-based or use token-based authentication?
    * We will use session-based auth for now
 
-### Acceptance criteria
+**Acceptance criteria**
 1. Given that I'm a logged-out user and
    *Then there will be a login form with an email and password field and a "Login" 
   button to submit the form.
@@ -67,7 +67,7 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 7. What happens if the user enters the wrong password confirmation?
    * Gives specific error message "Invalid password validation. Please try again"
 
-###  Acceptance Criteria
+** Acceptance Criteria**
 1. Given that I'm a user who has not signed up yet and
     *  When I'm on the / route
     * Then there will be a signup form with an email, username, and password field and 
@@ -406,6 +406,7 @@ As a logged in user, I want to be able to remove a trail from my visited list so
 * Or they can access their "Visited" list and click the remove button.
 
 **Acceptance Criteria**
+
 Given that I'm a logged-out user
 
 1. When I try to remove a trail from my visited list
@@ -449,10 +450,13 @@ As a logged in user, I want to be able to write a review on a trail I visited so
 * Then I will need to login since the button won't be available for logged out users.
 
 Given that I'm a logged in user
+
 1. When I want to click on the "Write A Review" button on a trails's page
-Then the user will be redirected to a new page to write a review
-There will be a text box for the user to write the review.
-When I want to submit the review
-Then I can click the "Submit" button
-When I want to cancel the review
-Then I can click the cancel button and be redirected to trail page
+* Then the user will be redirected to a new page to write a review
+* There will be a text box for the user to write the review.
+
+2. When I want to submit the review
+* Then I can click the "Submit" button
+
+3. When I want to cancel the review
+* Then I can click the cancel button and be redirected to trail page
