@@ -169,7 +169,7 @@ For logged in users only
 /trailShelf
 
 2. What would a new user see?
-* In the trailShelfs there would be a list of the trailLists and a button to add a new list
+* In the trailShelves there would be a list of the trailShelves and a button to add a new list
 * Visited list is empty
 What would users with many lists see?
 * In the trailShelf there would be a list Visited, followed by custom trailShelf and a button to add a new trailShelf
@@ -190,28 +190,28 @@ As logged-in user
 * Then trailShelfs are listed in the sidebar
 * And Visited trailShelf is listed on top and is selected
 * And custom lists are following in alphabetical order
-* And each custom list would have a form with method DELETE and trailList "/trailList/:id(\d+)"
+* And each custom list would have a form with method DELETE and trailShelves "/trailShelves/:id(\d+)"
 When trails marked as visited
 * Then trails are listed in the main area
 When no trails marked as Visited
 * Then the main area has a link "Add trails" that redirects to / homepage
-When clicking on the trailList name
+When clicking on the trailShelves name
 * Then update the main area with trails assigned in the trail
 
 # Create trailShelf
 For logged-in users only
 ** Questions**
 
-1. Where can the user access the form to add a new trailList?
-* /trailList
+1. Where can the user access the form to add a new trailShelves?
+* /trailShelves
 
 2. Is form visible?
-* No, it's hidden until the Add trailList button is not clicked
+* No, it's hidden until the Add trailShelves button is not clicked
 
 **Acceptance Criteria**
 
-1. When the Add trailList button clicked
-* Then show hidden form with field "TrailList name" and "Add trailList button"
+1. When the Add trailShelves button clicked
+* Then show hidden form with field "Shelf name" and "Add Shelf button"
 * And there should be hidden field _csrf on that field
 * And form has method POST and action /routes
 
