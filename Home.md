@@ -1,5 +1,5 @@
 
-# Welcome to Mix-Trails
+# Welcome to MixTrails
 MixTrails, a [goodreads](https://www.goodreads.com/) clone, is a social media application that allows users to explore new hiking trails around the united states, add them to their list if they've visited, and leave a review that can be seen by other users.
 
 # [Feature List](https://github.com/makon57/12week-group-project/wiki/Feature-List)
