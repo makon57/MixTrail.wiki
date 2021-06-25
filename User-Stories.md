@@ -266,58 +266,58 @@ When the trail wasn't yet visited
 * Then to mark trail as visited rate the park
 * And the Review form has mandatory rate field
 
-# See all the trailList for the user
+# See all the trailShelves for the user
 For logged in users only
 **Questions**
 What route is used?
-/trailList
+/trailShelves
 
 What would a new user see?
-* In trailList there would be a list Visited and a button to add a new personalized trailList
-* Visited list a default trailList and comes empty
+* In trailShelves there would be a list Visited and a button to add a new personalized trailShelves
+* Visited list a default trailShelves and comes empty
 
-What would users with many trailList see?
-* List of all existing trailLists
+What would users with many trailShelves see?
+* List of all existing trailShelves
 
 **Acceptance Criteria**
 As a logged-out user
 
-1. When navigating to "/trailLists"
+1. When navigating to "/trailShelves"
 Then shows 404 page
 
 As logged-in user
 2. When a new user's created
-* Then trailLists are listed in the sidebar
-* And only one trailList listed - Visited (default)
+* Then trailShelves are listed in the sidebar
+* And only  trailShelves listed - Visited , has vistied (default)
 * And no trails added
 * And the main area has a link "Add Trails" that redirects to / homepage
 
-3. When the user has many trailList
-* Then trailLists are listed in the sidebar
+3. When the user has many trailShelves
+* Then trailShelves are listed in the sidebar
 * And Visited list is displayed on top and is selected
-* And custom trailLists are following in alphabetical order
-* And each custom list would have a form with method DELETE and route "/trailLists/:id(\d+)"
+* And custom trailShelves are following in alphabetical order
+* And each custom list would have a form with method DELETE and route "/trailShelves/:id(\d+)"
 
 4. When trails marked as visited
 * Then trails are listed in the main area
 * When no trails marked as Visited
 * Then the main area has a link "Add Trails" that redirects to / homepage
 
-# Create a trailList
+# Create a trailShelves
 For logged-in users only
 **Questions**
 
-1. Where can the user access the form to add a new list?
-/trailLists
+1. Where can the user access the form to add a new shelf?
+/trailShelves
 
 2. Is form visible?
-* No, it's hidden until the Add trailList button is not clicked
+* No, it's hidden until the Add trailShelves button is not clicked
 
 **Acceptance Criteria**
-1. When the Add trailList button clicked
-* Then show hidden form with field "trailList name" and "Add trailList button"
+1. When the Add trailShelves button clicked
+* Then show hidden form with field "trailShelves name" and "Add trailShelves button"
 * And there should be hidden field _csrf on that field
-* And form has method POST and action /trailList
+* And form has method POST and action /trailShelves
 
 2. When the form submitted with an empty field
 * Then show error message "Invalid name :( Try again"
@@ -325,15 +325,15 @@ For logged-in users only
 3. When form submitted with route name longer than 150 characters
 * Then show error message "Name is too long :( Try again"
 
-4. When trailList is successfully created
+4. When trailShelves is successfully created
 * Then add trail name to the list and select it
 * And the main area has a link "Add trails" that redirects to / homepage
 
-# Add trail to trailList
+# Add trail to trailShelves
 For logged in users only
 
 **Questions**
-1. How can user add trail to the trailList?
+1. How can user add trail to the trailShelves?
 * On the trail page "/trails/:id(\d+)" through dropdown menu selection
 
 **Acceptance Criteria**
@@ -341,11 +341,11 @@ For logged in users only
 * Then the drop-down menu isn't rendered
 
 2. When a logged-in user goes to the trails page
-* Then show a drop-down menu with user's trailLists
+* Then show a drop-down menu with user's trailShelves
 * And allow multiple choice for the form
 * And do not redirect
 
-#Remove park from the trailList
+#Remove trail from the trailList
 For logged-in users only
 **Questions**
 
@@ -391,7 +391,7 @@ Given that I'm a logged in user
 
 3. When I mark the trail as visited
 * Then the trails's page will show in bold that the trail has been visited
-* Then the trail will display on the "Visited" list in /trailLists page
+* Then the trail will display on the "Visited" list in /trailShelves page
 
 # Remove trail from visited
 
@@ -460,3 +460,27 @@ Given that I'm a logged in user
 
 3. When I want to cancel the review
 * Then I can click the cancel button and be redirected to trail page
+
+As a logged in user, I want to be able to remove my review from a park so other viewers can't see my review because I changed my mind about my opinion.
+
+# Remove review
+**Questions**
+
+1. Will the user need to login before they can remove a a review?
+* Yes, user will need to login.
+1. Where can the user remove the review?
+User can access the /trails/:id page and click the remove button next to their review.
+1. What happens if the user didn't mean to delete their review?
+* User will need to re-write their review
+
+**Acceptance Criteria**
+Given that I'm a logged-out user
+
+1. When I try to remove a review
+* Then I will need to login since the button won't be available to logged out users.
+Given that I'm a logged in user
+
+1. When I want to to remove a review
+* Then the remove/delete button will be available next at the review I wrote only.
+* When I click "Remove/Delete" on my review
+* Then the trails page will re-render to have the review removed.
