@@ -23,7 +23,7 @@
 | updatedAt | date | not null |
 
 * belongsTo Users 
-* hasMany Trails through Joins association
+* belongsToMany Trails through Joins association
 
 
 # Joins 
