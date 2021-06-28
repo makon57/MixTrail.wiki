@@ -60,7 +60,7 @@
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| trailId | integer| not null, FK(Trails|
+| trailId | integer| not null, FK(Trails)|
 | userId | integer | not null,FK(Users)|
 | rating | integer | not null |
 | text | text | not null |
