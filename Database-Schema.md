@@ -9,12 +9,11 @@
 | updatedAt |  date  | not null |
 
 * hasMany Reviews 
-* hasMany TrailShelves 
-* hasMany TrailLists through TrailShelves association
+* hasMany TrailLists 
 * hasMany Trails through Reviews association
 
 
-# TrailShelves
+# TrailLists
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
@@ -24,21 +23,21 @@
 | updatedAt | date | not null |
 
 * belongsTo Users 
-* hasMany TrailList 
+* hasMany Trails through Joins association
 
 
-# TrailLists 
+# Joins 
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
 | trailId | integer| not null, FK(Trails)|
-| trailShelfId | integer | not null, FK(TrailShelves) |
+| trailListId | integer | not null, FK(TrailList) |
 | hasVisited | boolean | |
 | wantToVisit | boolean | |
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
-* belongsTo TrailShelves 
+* belongsTo TrailLists 
 * hasMany Trails 
 
 
@@ -52,7 +51,7 @@
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
-* belongsToMany TrailLists 
+* belongsToMany TrailLists through Joins
 * hasMany Reviews
 
 
@@ -70,4 +69,4 @@
 * belongsTo Users 
 * belongsTo Trails
 
-![MixTrail Database Schema](https://i.imgur.com/smg0uCW.png)
+![MixTrail Database Schema](https://i.imgur.com/6Er7jgG.png)
