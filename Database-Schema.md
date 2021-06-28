@@ -18,7 +18,7 @@
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| name | string(255) | null, unique|
+| name | string(255) | not null, unique|
 | userId | integer | not null,FK(Users) |
 | createdAt | date | not null |
 | updatedAt | date | not null |
@@ -31,8 +31,8 @@
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| trailId | integer| null, FK(Trails)|
-| trailShelvesId | integer | not null,FK(TrailShelves) |
+| trailId | integer| not null, FK(Trails)|
+| trailShelfId | integer | not null,FK(TrailShelves) |
 | hasVisited | boolean | |
 | wantToVisit | boolean | |
 | createdAt | date | not null |
@@ -46,7 +46,7 @@
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| name | string(50) | null, unique|
+| name | string(50) | not null, unique|
 | description | text | not null |
 | state | string(50) | not null |
 | createdAt | date | not null |
@@ -60,7 +60,7 @@
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| trailId | integer| null, FK(Trails|
+| trailId | integer| not null, FK(Trails|
 | userId | integer | not null,FK(Users)|
 | rating | integer | not null |
 | text | text | not null |
