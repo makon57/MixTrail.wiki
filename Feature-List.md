@@ -11,11 +11,11 @@
 ## 3. Trail List (Bookshelves) 
 - Logged in users can create/edit their trail shelf
 - Holds all existing list of trails add to a specific list
--  Edit status of trails (have visited, want to visit)
+- Edit status of trails (have visited, want to visit)
 
 ## 4. Reviews/Ratings
-- Logged in users can post/delete reviews/ratings of a trail
-- All users can see the reviews and ratings
+- Logged in users can post/delete reviews of a trail
+- All users can see the reviews 
 
 ## 5. Bonus:
 - Edit reviews 
