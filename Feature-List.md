@@ -9,13 +9,14 @@
 - Pre-filled Trail information in the database
 
 ## 3. Trail List (Bookshelves) 
-- Logged in users can create/edit their trail shelf
-- Holds all existing list of trails add to a specific list
-- Edit status of trails (have visited, want to visit)
+- Logged in users can add trails to the visited and want to visit lists
+- Holds all existing list of trails added to a specific list
+- (have visited, want to visit)
 
 ## 4. Reviews/Ratings
 - Logged in users can post/delete reviews of a trail
 - All users can see the reviews 
 
 ## 5. Bonus:
-- Edit reviews 
+- Edit reviews
+
