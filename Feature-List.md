@@ -8,14 +8,9 @@
 - All users can browse through listed trails
 - Pre-filled Trail information in the database
 
-## 3. Trail Shelves (Bookshelves) 
+## 3. Trail List (Bookshelves) 
 - Logged in users can create/edit their trail shelf
-- Holds all existing list of trail shelfs
-
-
-## 4. Trail Lists ( list of trail in a shelf)
-- Logged in users can create/edit their trail list
-- Collection of trails for a specific trail shelf
+- Holds all existing list of trails add to a specific list
 -  Edit status of trails (have visited, want to visit)
 
 ## 4. Reviews/Ratings
