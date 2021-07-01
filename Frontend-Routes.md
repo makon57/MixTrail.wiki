@@ -39,8 +39,8 @@ This page displays individual hiking trails with associated a review and visited
 - DELETE /trails/:id/rate
 - PATCH /trails/:id/rate
  
-# `/trailshelves:id`
-this page display all the different trails that you have added to your trailshelve. The user is able to access each trail through this page, as well as delete a trial from their traillist.
+# `/trailLists:id`
+this page display all the different trails that you have added to your tralList. The user is able to access each trail through this page, as well as delete a trial from their traillist.
 
-- GET /trailshelves/:id
-- PATCH /trailshelves/:id
+- GET /trailLists/:id
+- PATCH /trailLists/:id
