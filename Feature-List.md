@@ -8,14 +8,16 @@
 - All users can browse through listed trails
 - Pre-filled Trail information in the database
 
-## 3. Trail List (Bookshelves) 
+
+## 3. Reviews/Ratings
+- Logged in users can post/delete reviews of a trail
+- All users can see the reviews 
+
+## 4. Trail List (Bookshelves) * still in progress*
 - Logged in users can add trails to the visited and want to visit lists
 - Holds all existing list of trails added to a specific list
 - (have visited, want to visit)
 
-## 4. Reviews/Ratings
-- Logged in users can post/delete reviews of a trail
-- All users can see the reviews 
 
 ## 5. Bonus:
 - Edit reviews
