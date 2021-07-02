@@ -42,7 +42,7 @@
       *   Then I will be redirected to the homepage at the /route.
 
 5. Given that I am a logged-in user
-    *  When I refresh the homepage at the /route
+    *  When I refresh the homepage at the / route 
     *    Then I will still be logged in
 6. Given that I am a logged-out user
     *   When I try to navigate to the homepage at the / route
@@ -71,7 +71,7 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 1. Given that I'm a user who has not signed up yet and
     *  When I'm on the / route
     * Then there will be a signup form with an email, username, and password field and 
-     a "Sign Up" button to submit the form on the sidebar.
+     a "Sign Up" button to submit the form 
 
 2. When I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Sign Up" button
     * Then at the top of the form, I will see a red message User with that email or 
